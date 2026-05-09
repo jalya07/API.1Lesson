@@ -1,12 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "4s5weOE5fqI=",
+  "dgSpecHash": "KcMkREQ1qb0=",
   "success": true,
   "projectFilePath": "/Users/jalyahesenli/RiderProjects/WebApplication4/WebApplication4/WebApplication4.csproj",
   "expectedPackageFiles": [
     "/Users/jalyahesenli/.nuget/packages/azure.core/1.47.1/azure.core.1.47.1.nupkg.sha512",
     "/Users/jalyahesenli/.nuget/packages/azure.identity/1.14.2/azure.identity.1.14.2.nupkg.sha512",
     "/Users/jalyahesenli/.nuget/packages/humanizer.core/2.14.1/humanizer.core.2.14.1.nupkg.sha512",
+    "/Users/jalyahesenli/.nuget/packages/microsoft.aspnetcore.identity.entityframeworkcore/10.0.0/microsoft.aspnetcore.identity.entityframeworkcore.10.0.0.nupkg.sha512",
     "/Users/jalyahesenli/.nuget/packages/microsoft.aspnetcore.openapi/10.0.7/microsoft.aspnetcore.openapi.10.0.7.nupkg.sha512",
     "/Users/jalyahesenli/.nuget/packages/microsoft.bcl.asyncinterfaces/8.0.0/microsoft.bcl.asyncinterfaces.8.0.0.nupkg.sha512",
     "/Users/jalyahesenli/.nuget/packages/microsoft.bcl.cryptography/9.0.4/microsoft.bcl.cryptography.9.0.4.nupkg.sha512",
